@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug C (MinGW-w64, terminal integrada)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal",
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\mingw64\\bin\\gdb.exe",
+            "preLaunchTask": "C/C++: gcc build active file",
+            "postDebugTask": "delete exe"
+
+            
+        }
+    ]
+}

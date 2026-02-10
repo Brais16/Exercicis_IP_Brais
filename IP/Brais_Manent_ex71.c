@@ -2,8 +2,8 @@
 i l’ha d’escriure dins un fitxer anomenat vector multiplicat.*/
 
 
- #include <stdio.h>
- #include <string.h>
+#include <stdio.h>
+#include <string.h>
 
 int main(){
     FILE *f;
@@ -18,13 +18,20 @@ int main(){
         printf("\n");
     }
 
-    f = fopen("vector.mult.txt", "w");
+    f = fopen("vectormult.txt", "w");
+     if (f == NULL) {
+        printf("Error en obrir el fitxer\n");
+        return 1;
+    }
 
     for ( i = 0; i < 10; i++)
     {
-        printf("%d", deunum[i]);
+        fprintf(f,"%d ", deunum[i]*5);
     }
     
+    fclose(f);
+
+    printf("Ja tens els valors multiplicats per 5 a vectormult.txt :)");
 
 
     

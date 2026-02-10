@@ -13,7 +13,7 @@ int main (){
     fgets(cadena, sizeof(cadena), stdin );
     strtok(cadena, "\n");
 
-    for(i=0;i<strlen(cadena);i++)
+    for(i=0; i<strlen(cadena);i++)
     {
         if(cadena[i]=='a' || cadena[i]=='e' || cadena[i]=='i' || cadena[i]=='o' || cadena[i]=='u' || cadena[i]=='A' || cadena[i]=='E' || cadena[i]=='I' || cadena[i]=='O' || cadena[i]=='U')
         {

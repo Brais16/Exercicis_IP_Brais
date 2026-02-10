@@ -1,15 +1,22 @@
 //Fer un programa que llegeixi un número del teclat i el guardi en un fitxer
 
 #include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <time.h>
 
 int main(){
-    FILE *f;
+    FILE * f;
     int num;
-    printf("Introdueix un numero: "); 
+
+    printf("Digues el numero: ");
     scanf("%d", &num);
 
     f = fopen("exemple.txt", "w");
-    fprintf(f,"%d", num);
-    fclose(f);
+    if (f == NULL){
+        printf("NO");
+    }
 
+    fprintf(f, "%d", num);
+    fclose(f);
 }

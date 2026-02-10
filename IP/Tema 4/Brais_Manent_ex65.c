@@ -21,26 +21,6 @@ int main() {
     }
 
 
-
-
-    //Exercici amb la complexitat:
-
-    printf(" \n Sense repeticions: \n");
-
-    int num;
-    int valors[6];
-
-    for (int j = 0; j < 6; j++)
-    {
-        num = rand()%49+1;
-        valors[j] = num;
-        
-
-    }
-
-    for (int x = 0; x < 6 ; x++){
-        printf("%d ", valors[x]);
-    }
     
 
 }
